@@ -1,0 +1,78 @@
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 800;
+}
+
+.subtitle {
+  margin-top: 6px;
+  font-size: 14px;
+  color: #52525b;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.cardTitle {
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.cardMeta {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #71717a;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.answerRow {
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #e4e4e7;
+  background: #fafafa;
+}
+
+.qTitle {
+  font-size: 13px;
+  color: #52525b;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.aValue {
+  font-size: 14px;
+  color: #111827;
+}
+
+.empty {
+  padding: 8px 0;
+  font-size: 14px;
+  color: #52525b;
+}

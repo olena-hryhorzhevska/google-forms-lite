@@ -1,0 +1,66 @@
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #e4e4e7;
+}
+
+.inner {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 36px;
+  height: 36px;
+  border-radius: 12px;
+  background: #4f46e5;
+}
+
+.brandText {
+  display: flex;
+  flex-direction: column;
+}
+
+.brandTitle {
+  font-size: 14px;
+  font-weight: 700;
+  line-height: 16px;
+}
+
+.brandSub {
+  font-size: 12px;
+  color: #71717a;
+  line-height: 14px;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.navLink {
+  font-size: 14px;
+  padding: 10px 12px;
+  border-radius: 10px;
+  color: #52525b;
+}
+
+.navLink:hover {
+  background: #fafafa;
+}
+
+.navLinkActive {
+  background: #f4f4f5;
+  color: #18181b;
+}
