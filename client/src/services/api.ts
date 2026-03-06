@@ -84,7 +84,7 @@ export type ResponseItem = {
 export const api = createApi({
   reducerPath: "api",
   baseQuery: fetchBaseQuery({
-    baseUrl: "http://localhost:4000",
+    baseUrl: import.meta.env.VITE_API_URL || "http://localhost:4000",
   }),
   tagTypes: ["Forms", "Responses"],
   endpoints: (builder) => ({
